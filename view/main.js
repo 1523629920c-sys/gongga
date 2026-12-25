@@ -1,8 +1,8 @@
 import * as THREE from './lib/three.module.min.js';
-import { COMMON, SUNLIB, Pass, rt, Atmosphere } from './atmosphere.js';
-import * as W from './world.js';
-import { Figure } from './figure.js';
-import { Sound } from './sound.js';
+import { COMMON, SUNLIB, Pass, rt, Atmosphere } from './atmosphere.js?v=a09b47af';
+import * as W from './world.js?v=a09b47af';
+import { Figure } from './figure.js?v=a09b47af';
+import { Sound } from './sound.js?v=a09b47af';
 
 const $ = s => document.querySelector(s), clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, t) => a + (b - a) * t, ss = (a, b, x) => { x = clamp((x - a) / (b - a)); return x * x * (3 - 2 * x); };
 const Q = new URLSearchParams(location.search), PHONE = /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);

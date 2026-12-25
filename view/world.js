@@ -1,6 +1,6 @@
 // 世界: 远山(真实高程+卫星影像) / 近景雪坡 / 岩石 / 经幡 / 吹雪 / 云
 import * as THREE from './lib/three.module.min.js';
-import { COMMON, SUNLIB } from './atmosphere.js';
+import { COMMON, SUNLIB } from './atmosphere.js?v=a09b47af';
 
 const HEAD = COMMON + SUNLIB + /* glsl */`
 uniform float uSunI,uAlt0; uniform vec3 uMoonDir; uniform float uMoonI; uniform vec3 uCam;
