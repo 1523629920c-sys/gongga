@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>贡嘎救援</title>
+<meta name="claude:search" content="一段约两分钟的手机竖屏游戏样片：背着一个人走上川西雪山垭口，日落时云散开，露出贡嘎主峰。单手按住行走、左右稳住重心，之后看金山、入夜和月出。写实的雪山徒步与救援题材，类似第一人称登山模拟。">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#0b0e13;overflow:hidden;overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+body{color:#fff;font:16px/1.7 "Noto Serif SC","Songti SC","Source Han Serif SC",STSong,SimSun,serif}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block}
+.lay{position:fixed;inset:0;padding:max(24px,env(safe-area-inset-top)) 26px max(30px,env(safe-area-inset-bottom));transition:opacity 1.4s;display:flex;flex-direction:column}
+.off{opacity:0!important;pointer-events:none}
+h1{font-weight:500;font-size:clamp(46px,14vw,68px);line-height:1.08;letter-spacing:.06em;text-shadow:0 2px 30px rgba(20,30,45,.45)}
+p{text-shadow:0 1px 12px rgba(10,16,26,.75)}
+#title{justify-content:space-between}#title .m{margin-top:9vh}#title .m p{margin-top:18px;max-width:17em;font-size:17px}
+.law{font-size:13px;line-height:1.65;opacity:.86}
+button{font:inherit;font-size:18px;color:#141a22;background:#f4f1ea;border:0;border-radius:3px;min-height:54px;padding:0 30px;letter-spacing:.12em;cursor:pointer}button:focus-visible{outline:2px solid #ffb27a;outline-offset:3px}
+#title button{width:100%;margin-bottom:18px}
+#load{background:#0b0e13;justify-content:flex-end;z-index:9}#bar{height:2px;background:#ffffff26;margin-top:12px}#bar i{display:block;height:100%;width:0;background:#ffb27a}
+#hud{pointer-events:none;justify-content:space-between}#top{display:flex;justify-content:space-between;font-size:15px;font-variant-numeric:tabular-nums;text-shadow:0 1px 10px rgba(10,16,26,.8)}#top b{font-weight:500;font-size:21px}
+#pad{align-self:center;position:relative;width:132px;height:132px;margin-bottom:10px}#ring{position:absolute;inset:0;transform:rotate(135deg)}#ring circle{fill:none;stroke-width:3.5;stroke-linecap:round}#nub{position:absolute;left:42px;top:42px;width:48px;height:48px;border-radius:50%;background:#ffffff38;border:1px solid #ffffff8c}
+#hint{text-align:center;height:28px;font-size:16px;text-shadow:0 1px 10px rgba(10,16,26,.9)}
+#sub{position:fixed;left:26px;right:26px;bottom:calc(238px + env(safe-area-inset-bottom));text-align:center;font-size:19px;opacity:0;transition:opacity .8s;text-shadow:0 1px 14px rgba(8,12,20,.95);pointer-events:none}#sub.show{opacity:1}#sub.him{color:#ffd9b8}
+#end{justify-content:flex-end;opacity:0;pointer-events:none;background:linear-gradient(transparent 35%,#060a12d9)}#end.show{opacity:1;pointer-events:auto}#end h2{font-weight:500;font-size:30px;line-height:1.35}#end p{margin:12px 0 22px;font-size:15px}
+</style></head><body>
+<canvas id="c"></canvas>
+<div id="title" class="lay off"><div class="m"><h1>贡嘎<br>救援</h1><p>你背着他，从雪里往垭口上走。天黑前，得翻过去。</p></div><div><button id="go">背起他，走</button><p class="law">戴耳机更好。山体来自真实高程与卫星影像，取景点在子梅垭口附近的山脊；脚下的雪面细节为重建。贡嘎保护区内未开放线路禁止穿越，请勿模仿。</p></div></div>
+<div id="hud" class="lay off"><div id="top"><span><b id="clk">17:55</b><br>12 月 25 日</span><span style="text-align:right"><b><span id="warm">33.4</span>℃</b><br>他的体温</span></div><div><p id="hint"></p><div id="pad" style="margin-inline:auto"><svg id="ring" viewBox="0 0 132 132"><circle cx="66" cy="66" r="52" stroke="#ffffff22" stroke-dasharray="245 327"/><circle class="k" cx="66" cy="66" r="52" stroke="#ffffff59"/><circle class="v" cx="66" cy="66" r="52" stroke="#fff"/></svg><div id="nub"></div></div></div></div>
+<div id="sub"></div>
+<div id="end" class="lay"><h2>月亮出来了。<br>下山还有 1,300 米。</h2><p id="stat"></p><button id="again">再走一次</button><p class="law" style="margin:16px 0 0">地形：Copernicus DEM GLO-30，© DLR/Airbus，由欧盟与 ESA 的 COPERNICUS 计划提供。影像：含修改后的 Copernicus Sentinel 数据 2026。地名坐标：© OpenStreetMap 贡献者。扫描素材：Poly Haven（CC0）。</p></div>
+<div id="load" class="lay"><p>正在搬运一座山…</p><div id="bar"><i></i></div></div>
+<script>addEventListener('error',e=>{const p=document.querySelector('#load p');if(p&&!document.querySelector('#load.off'))p.textContent='加载出错：'+(e.message||'请刷新重试')});addEventListener('unhandledrejection',e=>{const p=document.querySelector('#load p');if(p)p.textContent='加载出错：'+(e.reason&&e.reason.message||e.reason)});</script>
+<script>window.__total=11598726</script>
+<script type="module" src="main.js"></script>
+</body></html>
